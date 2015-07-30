@@ -35,6 +35,8 @@ CSDN下载地址
 
 [apktool](http://download.csdn.net/detail/vipzjyno1/7025111)
 
+[apktool for mac](http://download.csdn.net/detail/xue_wei_love/8633211)
+
 [dex2jar](http://download.csdn.net/detail/vipzjyno1/7025127)
 
 [jd-gui](http://download.csdn.net/detail/vipzjyno1/7025145)
